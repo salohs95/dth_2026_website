@@ -1,9 +1,8 @@
+
 /* root setup */
 
-/* here we import the Lexend font from Google fonts. You can browse other fonts at https://fonts.google.com/*/
 @import url("https://fonts.googleapis.com/css2?family=Lexend:wght@100..900&display=swap");
 
-/* here we set up project specific variables - this way we can keep the style consistent across all pages and elements. You can also create variable names for specific fonts and other elements */
 :root {
   --white: #f7f7f4;
   --black: #20252b;
@@ -24,15 +23,16 @@ body {
   margin: 0;
   font-weight: 300;
 }
+
 main {
   max-width: 1050px;
   margin: 55px auto;
   padding: 0 35px;
   line-height: 1.8;
 }
-/* some of HTML elements come with element specific style, we want to remove it so we can style them ourselves */
+
 a {
-  color: inherit; /* the "inherit" property ensures that the element uses the same style as its parent - an element specific style will overwrite this property*/
+  color: inherit;
   text-decoration: inherit;
 }
 
@@ -45,11 +45,12 @@ section {
 }
 
 /* navigation bar */
+
 #navBar {
   justify-content: space-between;
 }
 
-#navBar>a {
+#navBar > a {
   align-self: center;
   transition: ease-in-out, 0.3s;
 }
@@ -60,10 +61,11 @@ section {
   transition: ease-in-out, 0.3s;
 }
 
-#navBar>a:hover {
+#navBar > a:hover {
   color: var(--green);
   cursor: pointer;
 }
+
 .navLink:hover {
   color: var(--blue);
   cursor: pointer;
@@ -165,7 +167,7 @@ footer {
   margin: 0;
 }
 
-#footerBody{
+#footerBody {
   justify-content: center;
   align-items: center;
   width: 100%;
@@ -173,8 +175,6 @@ footer {
   margin: 0;
   padding: 0;
 }
-
-
 
 /* style classes */
 
@@ -202,12 +202,10 @@ footer {
 
 /* markdown content */
 
-/* markdown cannot add classes, so the first paragraph after a headline gets the light style this way */
 main h2 + p {
   font-weight: 200;
 }
 
-/* the resets at the top remove link colours and bullets everywhere, so we give them back inside main */
 main a {
   color: var(--blue);
   text-decoration: underline;
@@ -234,6 +232,7 @@ main img {
   width: 15%;
   font-weight: 100;
 }
+
 .outOfFocusArt h3 {
   font-weight: 300;
 }
@@ -245,18 +244,23 @@ main img {
 .btnDisabled {
   color: var(--light-blue);
 }
+
 .btnDisabled:hover {
   color: var(--light-blue);
   cursor: auto;
   transform: scale(1);
 }
 
-#page_two h2 { color: var(--red); }
+#page_two h2 {
+  color: var(--red);
+}
+
+/* article layout */
 
 .articleLayout {
   display: grid;
-  grid-template-columns: 1.5fr 0.7fr;
-  gap: 45px;
+  grid-template-columns: 1fr 1fr;
+  gap: 35px;
   align-items: center;
   margin: 35px 0;
 }
@@ -265,15 +269,20 @@ main img {
   line-height: 1.9;
 }
 
+/* balancing loop image */
+
 .articleLayout img {
   width: 100%;
-  max-width: 260px;
+  max-width: 450px;
   height: auto;
   display: block;
   margin: 0 auto;
   border-radius: 12px;
   box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
+  box-sizing: border-box;
 }
+
+/* mobile layout */
 
 @media (max-width: 700px) {
   .articleLayout {
@@ -282,6 +291,13 @@ main img {
   }
 
   .articleLayout img {
-    max-width: 300px;
+    width: 100%;
+    max-width: 450px;
   }
+
+  #totalCount {
+  align-self: center;
+  margin: 0;
+}
+
 }

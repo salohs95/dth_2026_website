@@ -37,7 +37,7 @@ Penpot is funded primarily by Decibel Partners and Athos Capital, two venture ca
 
 ## My verdict
 
-For my thesis I could see myself using Penpot. Though as I know Figma better and is what we have used in our major I could see myself using that instead. If I were focused in Open-source theme in my thesis, I would use Penpot.
+For my thesis I could see myself using Penpot. Though as I know Figma better and is what we have used in our major I could see myself using that instead. If I were focused in Open-source theme in my thesis, I would use Penpot. I find open-source nature interesting, as it aligns with the values of transparency, community-driven development and accessibility. It would also give me an opportunity to explore an alternative to more established design tools and gain experience with a different platform.
 
 
 ## References
